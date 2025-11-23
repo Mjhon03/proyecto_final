@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+venv/
+.env
+*.log
+.DS_Store
+.vscode/
+BigMartSales.csv
+EDA_plantilla.ipynb
+
